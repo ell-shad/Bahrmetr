@@ -1,0 +1,6 @@
+{
+  "name": "Bahrmetr",
+  "description": "An application to analyze and identify the Arabic prosody (Aruz / Arûz) meter of Azerbaijani and Turkish poetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
